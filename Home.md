@@ -6,3 +6,5 @@
 2. [Visual Studio CodeでJupyter Notebookを動かす ](https://dev.classmethod.jp/articles/visual-studio-code-jupyter-notebook/)
 3. [Visual Studio Codeのデバッグ設定](https://codeaid.jp/vscode-py-debug/)
  
+参考
+[google colaboratory](https://colab.research.google.com/notebooks/intro.ipynb?hl=ja)
